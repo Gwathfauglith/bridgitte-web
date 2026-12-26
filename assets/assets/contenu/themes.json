@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ouvertures",
+    "nom": "Ouvertures",
+    "description": "Choisir la bonne ouverture selon les points et la répartition."
+  },
+  {
+    "id": "reponses-1sa",
+    "nom": "Réponses à 1 SA",
+    "description": "Répondre à l'ouverture d'1 Sans-Atout de son partenaire."
+  },
+  {
+    "id": "conventions",
+    "nom": "Conventions",
+    "description": "Stayman, Texas et autres enchères conventionnelles."
+  },
+  {
+    "id": "entames",
+    "nom": "Entames",
+    "description": "Choisir la première carte contre un contrat adverse."
+  }
+]

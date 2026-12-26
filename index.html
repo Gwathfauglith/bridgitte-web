@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Remplacé par l'option base-href de « flutter build web ». -->
+  <base href="/bridgitte-web/">
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Apprends le bridge avec Bridgitte.">
+  <meta name="theme-color" content="#6650C8">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Bridgitte">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>Bridgitte</title>
+  <style>
+    :root { color-scheme: light dark; }
+    #loading { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center;
+      font: 18px system-ui, sans-serif; }
+    #loading img { width: 96px; border-radius: 24px; }
+  </style>
+</head>
+<body>
+  <div id="loading"><img src="icons/Icon-192.png" alt=""><p>Bridgitte arrive…</p></div>
+  <noscript><p>Pour utiliser Bridgitte, autorise JavaScript dans ton navigateur.</p></noscript>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('loading').remove());
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
