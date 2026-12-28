@@ -30,5 +30,21 @@
   {
     "id": "sans-atout",
     "nom": "Sans-atout"
+  },
+  {
+    "id": "reponses-majeure",
+    "nom": "Réponses à 1 en majeure"
+  },
+  {
+    "id": "reponses-mineure",
+    "nom": "Réponses à 1 en mineure"
+  },
+  {
+    "id": "redemande-ouvreur",
+    "nom": "Redemande de l’ouvreur"
+  },
+  {
+    "id": "deuxieme-enchere-repondant",
+    "nom": "2e enchère du répondant"
   }
 ]

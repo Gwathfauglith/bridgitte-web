@@ -5,7 +5,7 @@
       "ouvertures",
       "mineures"
     ],
-    "titre": "Jeu régulier 12 - 14 hl ouverture de 1K",
+    "titre": "Ouverture de 1k avec 14Hl",
     "question": "Quelle est ton ouverture ?",
     "reponse": "1K",
     "mauvaisesReponses": [
@@ -49,7 +49,7 @@
       "ouvertures",
       "mineures"
     ],
-    "titre": "Jeu régulier 12-14 HL ouverture de 1T",
+    "titre": "Ouverture de 1T avec 13HL",
     "question": "Quelle est ton ouverture ?",
     "reponse": "1T",
     "mauvaisesReponses": [
@@ -93,7 +93,7 @@
       "ouvertures",
       "sans-atout"
     ],
-    "titre": "Jeu régulier 15-17 HL ouverture de 1SA",
+    "titre": "Ouverture de 1SA avec un jeu régulier de 16HL",
     "question": "Quelle est ton ouverture ?",
     "reponse": "1SA",
     "mauvaisesReponses": [
@@ -339,7 +339,7 @@
       "ouvertures",
       "sans-atout"
     ],
-    "titre": "Jeu régulier sans majeure 5ème de 20-21h",
+    "titre": "Ouverture de 2SA",
     "question": "Quelle est ton ouverture ?",
     "reponse": "2sa",
     "mauvaisesReponses": [
@@ -431,7 +431,7 @@
       "ouvertures",
       "sans-atout"
     ],
-    "titre": "Ouverture de jeux réguliers sans majeure 5ème avec 18-19hl",
+    "titre": "Ouverture de 1K avec redemande de 2SA avec 18hl",
     "question": "Quelle est ton ouverture ?",
     "reponse": "1K",
     "mauvaisesReponses": [
@@ -466,6 +466,1907 @@
     }
   },
   {
+    "id": "fiche-gfn6q7a2",
+    "themes": [
+      "ouvertures",
+      "majeures"
+    ],
+    "titre": "Ouverture de 1c avec 11h, 13hl et 6 cartes à c",
+    "question": "Quelle est ton ouverture ?",
+    "reponse": "1c",
+    "mauvaisesReponses": [
+      {
+        "texte": "1p"
+      },
+      {
+        "texte": "1t"
+      },
+      {
+        "texte": "1k"
+      },
+      {
+        "texte": "1sa"
+      },
+      {
+        "texte": "2c",
+        "pourquoi": "L'ouverture de 2c est une barrage qui se fait avec un jeu faible"
+      },
+      {
+        "texte": "p",
+        "pourquoi": "On a effectivement 11h ici mais il ne faut pas oublier les points L"
+      }
+    ],
+    "explication": "Ici on a 11H mais 13 HL ! Il faut donc ouvrir ici, et même si on a 6 c, il faut ouvrir de 1c",
+    "difficulte": 1,
+    "jeu": {
+      "mains": {
+        "S": {
+          "P": "V2",
+          "C": "ADV542",
+          "K": "96",
+          "T": "R84"
+        }
+      }
+    }
+  },
+  {
+    "id": "fiche-wxha7kpl",
+    "themes": [
+      "ouvertures",
+      "sans-atout"
+    ],
+    "titre": "Ouverture de 2SA avec 19H 20 HL",
+    "question": "Quelle est ton ouverture ?",
+    "reponse": "2SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "1T",
+        "pourquoi": "Attention aux points L. Tu as certes 19 H mais 20HL donc il ne faut pas faire 1T puis la redemande à 2SA qui ne montre que 18-19hl"
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Tu as trop de points ici. Pour dire 1SA il faut 15-17hl"
+      },
+      {
+        "texte": "1P"
+      },
+      {
+        "texte": "1C"
+      }
+    ],
+    "explication": "Avec 20HL on est dans la zone 20-21Hl la bonne ouverture est donc de 2SA",
+    "difficulte": 1,
+    "jeu": {
+      "mains": {
+        "S": {
+          "P": "D109",
+          "C": "RD4",
+          "K": "A6",
+          "T": "ARV98"
+        }
+      }
+    }
+  },
+  {
+    "id": "fiche-9bowhsk1",
+    "themes": [
+      "reponses-1sa",
+      "sans-atout"
+    ],
+    "titre": "Réponse à l'ouverture de 1SA : 3SA",
+    "question": "Quelle est ta réponse à l'ouverture de 1SA de ton partenaire ? ",
+    "reponse": "3SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "2SA",
+        "pourquoi": "Ici tu as trop de points pour enchérir 2 SA"
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "Attention 2K est un Texas pour les coeurs "
+      },
+      {
+        "texte": "2T",
+        "pourquoi": "Attention 2t est un Stayman"
+      },
+      {
+        "texte": "2C"
+      },
+      {
+        "texte": "2P"
+      }
+    ],
+    "explication": "Le partenaire a ouvert de 1SA on sait donc qu'il possède 15-17hl. Lorsque l'on additionne nos 11H cela fait 26-28Hl. C'est amplement suffisant pour appeler la manche à 3SA qui nécessite 25HL.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV9",
+          "C": "D63",
+          "K": "V872",
+          "T": "R87"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-6j2zqlo7",
+    "themes": [
+      "reponses-1sa",
+      "sans-atout"
+    ],
+    "titre": "Réponse à 1SA : P",
+    "question": "Quelle est ta réponse à l'ouverture de 1SA de ton partenaire ?",
+    "reponse": "P",
+    "mauvaisesReponses": [
+      {
+        "texte": "2SA"
+      },
+      {
+        "texte": "2T"
+      },
+      {
+        "texte": "2K"
+      },
+      {
+        "texte": "2C"
+      },
+      {
+        "texte": "2P"
+      }
+    ],
+    "explication": "Le partenaire possède 15-17HL. Si on part du meilleur des cas (le partenaire a 17hl) il faudrait qu'en additionnant notre score nous arrivions au moins à 25H (la manche) pour qu'il soit utile de parler avec un jeu régulier. Ici 17hl + 4 hl = 21hl donc il faut P.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "V95",
+          "C": "D63",
+          "K": "V872",
+          "T": "876"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-iu896jmu",
+    "themes": [
+      "reponses-1sa",
+      "sans-atout"
+    ],
+    "titre": "Réponse à 1Sa : 2SA avec 8Hl",
+    "question": "Quelle est votre réponse à l'ouverture de 1SA de votre partenaire ?",
+    "reponse": "2SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "3SA",
+        "pourquoi": "Ici la manche à 3SA n'est pas assurée il faudrait avoir au moins 10HL"
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec nos 8HL si on ajoute les potentiels 17HL du partenaire on arrive aux 25HL nécessaire pour la manche à 3SA donc on ne peut pas P"
+      },
+      {
+        "texte": "2K"
+      },
+      {
+        "texte": "2T"
+      }
+    ],
+    "explication": "Avec nos 8HL si notre partenaire a 17HL nous avons les 25HL pour annoncer 3SA nous aimerions donc lui demander si il a plutôt 15hl ou 17 hl. Une enchère existe exactement pour cela et c'est 2SA",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV9",
+          "C": "D103",
+          "K": "V1072",
+          "T": "1087"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-ea5fd007e8c40a5f015dcdef",
+    "themes": [
+      "reponses-1sa",
+      "sans-atout"
+    ],
+    "titre": "Après 1SA : proposer le petit chelem (4SA, 17HL)",
+    "question": "Quelle est ta réponse à l’ouverture de 1SA de ton partenaire ?",
+    "reponse": "4SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "3SA",
+        "pourquoi": "La manche est sûre, mais tu passerais à côté d’un petit chelem possible."
+      },
+      {
+        "texte": "6SA",
+        "pourquoi": "Si ton partenaire n’a que 15HL, vous n’avez que 32HL : c’est un peu juste pour le petit chelem."
+      },
+      {
+        "texte": "5SA",
+        "pourquoi": "Il faudrait être sûr du petit chelem, ce qui n’est pas le cas si ton partenaire est minimum."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Cette enchère propose la manche avec environ 8HL. Tu es bien plus fort."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec au moins 32HL dans la ligne, il faut jouer au moins la manche."
+      }
+    ],
+    "explication": "Ton partenaire a 15-17HL et toi 17HL : vous avez entre 32 et 34HL. Le petit chelem demande 33HL, il est donc possible mais pas certain. 4SA le propose : ton partenaire dira 6SA s’il est maximum et passera s’il est minimum.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A9",
+          "C": "R63",
+          "K": "AR1072",
+          "T": "D98"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-6ada52bd77099921bc57a093",
+    "themes": [
+      "reponses-1sa",
+      "sans-atout"
+    ],
+    "titre": "Après 1SA : chercher le grand chelem (5SA, 20HL)",
+    "question": "Quelle est ta réponse à l’ouverture de 1SA de ton partenaire ?",
+    "reponse": "5SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "4SA",
+        "pourquoi": "Ton partenaire pourrait passer, alors que le petit chelem est certain."
+      },
+      {
+        "texte": "6SA",
+        "pourquoi": "Le petit chelem est sûr, mais tu renoncerais au grand chelem, encore possible."
+      },
+      {
+        "texte": "7SA",
+        "pourquoi": "Il faut 37HL. Vous ne les avez que si ton partenaire est maximum."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Tu es bien trop fort : au moins 35HL dans la ligne, c’est un chelem."
+      }
+    ],
+    "explication": "Avec les 15-17HL de ton partenaire, vous avez entre 35 et 37HL. Le petit chelem (33HL) est certain et le grand chelem (37HL) est possible. 5SA demande à ton partenaire de choisir entre 6SA et 7SA.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV6",
+          "C": "R63",
+          "K": "AR107",
+          "T": "RD8"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-8ee360ce780b654ae279bc8a",
+    "themes": [
+      "reponses-1sa",
+      "sans-atout"
+    ],
+    "titre": "Après 1SA : conclure au petit chelem (6SA, 18HL)",
+    "question": "Quelle est ta réponse à l’ouverture de 1SA de ton partenaire ?",
+    "reponse": "6SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "4SA",
+        "pourquoi": "Pas besoin de proposer : même avec 15HL en face, vous avez vos 33HL."
+      },
+      {
+        "texte": "5SA",
+        "pourquoi": "Cette enchère cherche le grand chelem, mais vous aurez au plus 35HL sur les 37HL nécessaires."
+      },
+      {
+        "texte": "7SA",
+        "pourquoi": "Il faut 37HL pour le grand chelem. Vous en avez au plus 35."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Tu manquerais un petit chelem certain."
+      }
+    ],
+    "explication": "Ton partenaire a 15-17HL et toi 18HL : vous avez entre 33 et 35HL. Le petit chelem (33HL) est certain et le grand chelem (37HL) est impossible. Tu peux conclure à 6SA.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "R96",
+          "C": "R63",
+          "K": "AR107",
+          "T": "RD8"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-20b1524e2cd78a165dbcb456",
+    "themes": [
+      "sans-atout"
+    ],
+    "titre": "Après 2SA : conclure à la manche (3SA, 5HL)",
+    "question": "Quelle est ta réponse à l’ouverture de 2SA de ton partenaire ?",
+    "reponse": "3SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "P",
+        "pourquoi": "Avec seulement 5HL, vous avez déjà les 25HL de la manche."
+      },
+      {
+        "texte": "4SA",
+        "pourquoi": "Cette enchère propose un petit chelem. Vous en êtes loin."
+      },
+      {
+        "texte": "5K",
+        "pourquoi": "La manche à SA demande 9 levées, celle à carreau 11 : 3SA est bien plus facile."
+      },
+      {
+        "texte": "6SA",
+        "pourquoi": "Il faudrait 33HL dans la ligne, vous en avez au plus 26."
+      }
+    ],
+    "explication": "L’ouverture de 2SA montre 20-21HL. Avec tes 5HL, vous avez 25 ou 26HL : la manche est certaine et le chelem impossible. Attention à ne pas passer parce que tu te trouves faible !",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "965",
+          "C": "63",
+          "K": "A10763",
+          "T": "854"
+        }
+      },
+      "encheres": [
+        "2SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-44c48a23eeea726898f5703c",
+    "themes": [
+      "sans-atout"
+    ],
+    "titre": "Après 2SA : proposer le petit chelem (4SA, 12HL)",
+    "question": "Quelle est ta réponse à l’ouverture de 2SA de ton partenaire ?",
+    "reponse": "4SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "3SA",
+        "pourquoi": "La manche est sûre, mais tu passerais à côté d’un petit chelem possible."
+      },
+      {
+        "texte": "6SA",
+        "pourquoi": "Si ton partenaire n’a que 20HL, il vous manque 1 point pour le petit chelem."
+      },
+      {
+        "texte": "5SA",
+        "pourquoi": "Il faudrait être sûr du petit chelem et espérer le grand."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec au moins 32HL dans la ligne, il faut jouer au moins la manche."
+      }
+    ],
+    "explication": "Ton partenaire a 20-21HL et toi 12HL : vous avez 32 ou 33HL. Le petit chelem demande 33HL : 4SA le propose, et ton partenaire dira 6SA s’il est maximum.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "965",
+          "C": "D3",
+          "K": "A103",
+          "T": "RD854"
+        }
+      },
+      "encheres": [
+        "2SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-1a5c57867e3850ed646cfe9e",
+    "themes": [
+      "reponses-majeure",
+      "majeures"
+    ],
+    "titre": "Après 1C : soutien à la manche, 4 atouts (4C, 15HLD)",
+    "question": "Quelle est ta réponse à l’ouverture de 1C de ton partenaire ?",
+    "reponse": "4C",
+    "mauvaisesReponses": [
+      {
+        "texte": "2C",
+        "pourquoi": "Le soutien simple montre 6-10HLD. Tu es trop fort."
+      },
+      {
+        "texte": "3C",
+        "pourquoi": "Le soutien à saut montre 11-12HLD. Tu es trop fort."
+      },
+      {
+        "texte": "1P",
+        "pourquoi": "Il faudrait 4 cartes à pique, et surtout tu as déjà trouvé un fit à cœur."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Avec un fit en majeure et un singleton, mieux vaut jouer à cœur."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec un fit et 15HLD, tu as largement de quoi jouer la manche."
+      }
+    ],
+    "explication": "Ton partenaire a au moins 5 cœurs et toi 4 : vous êtes fittés. Compte alors tes points HLD : 10H, 1 point de longueur et 4 points de distribution, soit 15HLD. Avec 13-15HLD, tu sautes directement à la manche.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV9",
+          "C": "D632",
+          "K": "2",
+          "T": "R8765"
+        }
+      },
+      "encheres": [
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-b6faae39360b32286b0a4177",
+    "themes": [
+      "reponses-majeure",
+      "majeures"
+    ],
+    "titre": "Après 1P : soutien simple, 3 atouts (2P, 10HLD)",
+    "question": "Quelle est ta réponse à l’ouverture de 1P de ton partenaire ?",
+    "reponse": "2P",
+    "mauvaisesReponses": [
+      {
+        "texte": "3P",
+        "pourquoi": "Il faudrait 11-12HLD."
+      },
+      {
+        "texte": "4P",
+        "pourquoi": "Il faudrait 13-15HLD."
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Avec 3 cartes à pique, tu as un fit : il faut le dire."
+      },
+      {
+        "texte": "2C",
+        "pourquoi": "Changer de couleur au palier de 2 demande au moins 11H. Et le fit à pique passe d’abord."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Dès 6HLD avec un fit, tu dois soutenir ton partenaire."
+      }
+    ],
+    "explication": "Ton partenaire a au moins 5 piques et toi 3 : vous avez un fit de 8 cartes. Tu as 10H et aucune distribution, soit 10HLD. C’est le soutien simple, de 6 à 10HLD.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV9",
+          "C": "D632",
+          "K": "652",
+          "T": "R87"
+        }
+      },
+      "encheres": [
+        "1P",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-6a85ec6807b6c1769c0beece",
+    "themes": [
+      "reponses-majeure",
+      "majeures"
+    ],
+    "titre": "Après 1C : annoncer 4 piques au palier de 1 (1P, 7H)",
+    "question": "Quelle est ta réponse à l’ouverture de 1C de ton partenaire ?",
+    "reponse": "1P",
+    "mauvaisesReponses": [
+      {
+        "texte": "1SA",
+        "pourquoi": "Avant de parler à SA, il faut annoncer tes 4 cartes à pique au palier de 1."
+      },
+      {
+        "texte": "2C",
+        "pourquoi": "Il faudrait au moins 3 cartes à cœur pour soutenir."
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "Changer de couleur au palier de 2 demande au moins 11H."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "À partir de 6 points, tu dois répondre."
+      }
+    ],
+    "explication": "Pas de fit à cœur (2 cartes), mais tu as 4 cartes à pique que tu peux annoncer au palier de 1. Avec 7H, tu as assez pour répondre. Cette enchère est forcing : ton partenaire devra reparler.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "DV92",
+          "C": "63",
+          "K": "V652",
+          "T": "R87"
+        }
+      },
+      "encheres": [
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-c17abf7ae9f8f04bee67273b",
+    "themes": [
+      "reponses-majeure",
+      "sans-atout"
+    ],
+    "titre": "Après 1P : ni fit ni couleur à annoncer (1SA, 7H)",
+    "question": "Quelle est ta réponse à l’ouverture de 1P de ton partenaire ?",
+    "reponse": "1SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "2C",
+        "pourquoi": "Changer de couleur au palier de 2 demande au moins 11H."
+      },
+      {
+        "texte": "2P",
+        "pourquoi": "Il faudrait au moins 3 cartes à pique pour soutenir."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Cette enchère montre 11H avec un jeu régulier."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "À partir de 6 points, tu dois répondre."
+      }
+    ],
+    "explication": "Pas de fit à pique, et aucune couleur à annoncer au palier de 1. Avec 6-10H, il reste 1SA.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "92",
+          "C": "DV63",
+          "K": "V652",
+          "T": "R87"
+        }
+      },
+      "encheres": [
+        "1P",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-ddec937879555cdda63c3cb9",
+    "themes": [
+      "reponses-majeure",
+      "majeures"
+    ],
+    "titre": "Après 1C : soutien à saut, 5 atouts (3C, 11HLD)",
+    "question": "Quelle est ta réponse à l’ouverture de 1C de ton partenaire ?",
+    "reponse": "3C",
+    "mauvaisesReponses": [
+      {
+        "texte": "2C",
+        "pourquoi": "Le soutien simple montre 6-10HLD. N’oublie pas ta distribution !"
+      },
+      {
+        "texte": "4C",
+        "pourquoi": "D’après le compte des points, il faudrait 13-15HLD."
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Avec 5 cartes à cœur, tu as un très beau fit : il faut le dire."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec un fit et 11HLD, tu dois soutenir ton partenaire."
+      }
+    ],
+    "explication": "Tu n’as que 6H, mais avec 5 atouts et un singleton tu ajoutes 5 points de distribution, soit 11HLD. Le soutien à saut montre 11-12HLD et propose la manche.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "9",
+          "C": "DV632",
+          "K": "7652",
+          "T": "R87"
+        }
+      },
+      "encheres": [
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-ee3d347638c3f94cb309beaa",
+    "themes": [
+      "reponses-majeure",
+      "majeures"
+    ],
+    "titre": "Après 1C : annoncer 5 piques avec un jeu fort (1P, 17H)",
+    "question": "Quelle est ta réponse à l’ouverture de 1C de ton partenaire ?",
+    "reponse": "1P",
+    "mauvaisesReponses": [
+      {
+        "texte": "3SA",
+        "pourquoi": "Cette enchère montre 12-14H, et ton partenaire pourrait passer. Tu es plus fort."
+      },
+      {
+        "texte": "4P",
+        "pourquoi": "Rien ne dit que ton partenaire a du pique. Prends le temps de chercher."
+      },
+      {
+        "texte": "2C",
+        "pourquoi": "Il faudrait 3 cartes à cœur, et cette enchère montre un jeu faible."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Cette enchère montre 11H avec un jeu régulier."
+      }
+    ],
+    "explication": "Pas de fit à cœur, mais 5 beaux piques à annoncer au palier de 1. Pas besoin de sauter pour montrer ta force : 1P est forcing, ton partenaire ne peut pas passer. Tu montreras ton jeu au tour suivant.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "ARDV9",
+          "C": "63",
+          "K": "A65",
+          "T": "R87"
+        }
+      },
+      "encheres": [
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-8ed052ddf5d7b0f3cafbdde9",
+    "themes": [
+      "reponses-mineure",
+      "majeures"
+    ],
+    "titre": "Après 1K : annoncer 4 piques avec un jeu faible (1P, 6H)",
+    "question": "Quelle est ta réponse à l’ouverture de 1K de ton partenaire ?",
+    "reponse": "1P",
+    "mauvaisesReponses": [
+      {
+        "texte": "1SA",
+        "pourquoi": "Tu as une majeure 4e : elle passe avant les SA."
+      },
+      {
+        "texte": "1C",
+        "pourquoi": "Il faudrait 4 cartes à cœur."
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "La recherche du fit en majeure passe avant le soutien en mineure."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "À partir de 6 points, tu dois répondre."
+      }
+    ],
+    "explication": "Après une ouverture en mineure, on cherche d’abord un fit en majeure. Tu as 6H et 4 cartes à pique : dis 1P, même si tes piques ne sont pas très beaux.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "V932",
+          "C": "863",
+          "K": "D65",
+          "T": "R87"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-8cc1b84f4442ec7a8e4c8af7",
+    "themes": [
+      "reponses-mineure",
+      "sans-atout"
+    ],
+    "titre": "Après 1K : jeu régulier sans majeure 4e (3SA, 13H)",
+    "question": "Quelle est ta réponse à l’ouverture de 1K de ton partenaire ?",
+    "reponse": "3SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "1SA",
+        "pourquoi": "Cette enchère montre 6-10H. Tu es trop fort."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Cette enchère montre 11H. Tu es un peu trop fort."
+      },
+      {
+        "texte": "1C",
+        "pourquoi": "Il faudrait 4 cartes à cœur."
+      },
+      {
+        "texte": "1P",
+        "pourquoi": "Il faudrait 4 cartes à pique."
+      }
+    ],
+    "explication": "Tu n’as pas de majeure 4e et ton jeu est régulier : tu parles à SA. Avec 12-14H, c’est 3SA, puisque ton partenaire a ouvert.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "V93",
+          "C": "AD3",
+          "K": "D65",
+          "T": "RV87"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-c789abe7410f8a07c64e75cb",
+    "themes": [
+      "reponses-mineure",
+      "majeures"
+    ],
+    "titre": "Après 1K : 5 piques et 5 cœurs, la plus chère (1P)",
+    "question": "Quelle est ta réponse à l’ouverture de 1K de ton partenaire ?",
+    "reponse": "1P",
+    "mauvaisesReponses": [
+      {
+        "texte": "1C",
+        "pourquoi": "Avec 5 cartes dans chaque majeure, on commence par la plus chère : pique."
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Tes majeures passent avant les SA, et ton jeu n’est pas régulier."
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "Tu n’as qu’une carte à carreau."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec 7H et deux majeures 5e, tu dois répondre."
+      }
+    ],
+    "explication": "Avec les deux majeures 5e, on annonce d’abord la plus chère, donc pique, même si les cœurs sont plus beaux. Tu pourras parler des cœurs ensuite.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "98532",
+          "C": "A8763",
+          "K": "5",
+          "T": "R8"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-10f8190c206ef5cd8c119b0f",
+    "themes": [
+      "reponses-mineure",
+      "sans-atout"
+    ],
+    "titre": "Après 1K : 6 trèfles, trop faible pour 2T (1SA, 7H)",
+    "question": "Quelle est ta réponse à l’ouverture de 1K de ton partenaire ?",
+    "reponse": "1SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "2T",
+        "pourquoi": "Tu as bien 6 trèfles, mais changer de couleur au palier de 2 demande au moins 11H."
+      },
+      {
+        "texte": "1P",
+        "pourquoi": "Il faudrait 4 cartes à pique."
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "Tu n’as que 2 cartes à carreau."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "À partir de 6 points, tu dois répondre."
+      }
+    ],
+    "explication": "Pas de majeure 4e, et pas assez de points pour annoncer tes trèfles au palier de 2. Il reste 1SA, avec 6-10H, même si ton jeu n’est pas fait pour les SA. On l’appelle le 1SA « poubelle ».",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A32",
+          "C": "86",
+          "K": "65",
+          "T": "R86543"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-03125f3032b011f3a88e1eef",
+    "themes": [
+      "reponses-mineure",
+      "majeures"
+    ],
+    "titre": "Après 1K : 4 piques et 4 cœurs, la plus économique (1C)",
+    "question": "Quelle est ta réponse à l’ouverture de 1K de ton partenaire ?",
+    "reponse": "1C",
+    "mauvaisesReponses": [
+      {
+        "texte": "1P",
+        "pourquoi": "Avec 4 cartes dans chaque majeure, on commence par la plus économique : cœur."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Tu as les points, mais il faut d’abord chercher un fit en majeure."
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Tes majeures passent avant les SA, et tu es trop fort pour cette enchère."
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "La recherche du fit en majeure passe avant le soutien en mineure."
+      }
+    ],
+    "explication": "Avec les deux majeures 4e, on annonce la plus économique : 1C. Si ton partenaire a 4 piques, il pourra dire 1P et vous trouverez quand même votre fit.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A932",
+          "C": "A863",
+          "K": "D65",
+          "T": "R8"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-c450423e668d94ebd25f1f58",
+    "themes": [
+      "reponses-mineure",
+      "mineures"
+    ],
+    "titre": "Après 1K : 6 trèfles, assez fort pour 2T (11H)",
+    "question": "Quelle est ta réponse à l’ouverture de 1K de ton partenaire ?",
+    "reponse": "2T",
+    "mauvaisesReponses": [
+      {
+        "texte": "1SA",
+        "pourquoi": "Cette enchère montre 6-10H. Tu es trop fort."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Tu as bien 11H, mais cette enchère demande un jeu régulier. Tu as un singleton."
+      },
+      {
+        "texte": "1P",
+        "pourquoi": "Il faudrait 4 cartes à pique."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Cette enchère montre 12-14H et un jeu régulier."
+      }
+    ],
+    "explication": "Pas de majeure 4e, mais une belle longueur à trèfle et les 11H qu’il faut pour changer de couleur au palier de 2. Cette enchère est forcing : ton partenaire devra reparler.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A32",
+          "C": "8",
+          "K": "A65",
+          "T": "R86543"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-82b8a6c975d50878392e9c44",
+    "themes": [
+      "redemande-ouvreur",
+      "majeures"
+    ],
+    "titre": "Ouvreur après 1T - 1C : soutien simple (2C, 13HLD)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "2C",
+    "mauvaisesReponses": [
+      {
+        "texte": "3C",
+        "pourquoi": "Il faudrait 17-19HLD."
+      },
+      {
+        "texte": "4C",
+        "pourquoi": "Il faudrait 20-23HLD."
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Tu as 4 cartes à cœur : le fit en majeure passe avant les SA."
+      },
+      {
+        "texte": "2T",
+        "pourquoi": "Tu n’as que 4 trèfles, et tu cacherais ton fit à cœur."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
+      }
+    ],
+    "explication": "Ton partenaire a au moins 4 cœurs et toi aussi : vous êtes fittés. Tu as 12H et 1 point pour le doubleton, soit 13HLD. Avec 12-16HLD, tu soutiens simplement à 2C.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A3",
+          "C": "V984",
+          "K": "A65",
+          "T": "R863"
+        }
+      },
+      "encheres": [
+        "1T",
+        "passe",
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-f47207bcba1e6725fb4ca733",
+    "themes": [
+      "redemande-ouvreur",
+      "majeures"
+    ],
+    "titre": "Ouvreur après 1P - 2P : s’arrêter avec un jeu minimum",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "P",
+    "mauvaisesReponses": [
+      {
+        "texte": "3P",
+        "pourquoi": "Pour proposer la manche, il faudrait 17-19HLD."
+      },
+      {
+        "texte": "4P",
+        "pourquoi": "Pour sauter à la manche, il faudrait 20-23HLD."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Le fit à pique est trouvé, et tu n’as pas de quoi aller plus loin."
+      },
+      {
+        "texte": "3K",
+        "pourquoi": "Le fit à pique est trouvé, inutile de chercher une autre couleur."
+      }
+    ],
+    "explication": "Le soutien à 2P montre 6-10HLD. Tu es dans la zone minimum (12-16HLD) : la manche est trop loin. L’atout est trouvé, tu peux passer.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AD863",
+          "C": "43",
+          "K": "A65",
+          "T": "D83"
+        }
+      },
+      "encheres": [
+        "1P",
+        "passe",
+        "2P",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-47609f7b4a9e53c7f2bea54c",
+    "themes": [
+      "redemande-ouvreur",
+      "sans-atout"
+    ],
+    "titre": "Ouvreur après 1T - 1C : jeu régulier sans fit (1SA, 12H)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "1SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "2C",
+        "pourquoi": "Ton partenaire ne promet que 4 cœurs. Il t’en faudrait 4 aussi pour soutenir."
+      },
+      {
+        "texte": "1P",
+        "pourquoi": "Il faudrait 4 cartes à pique."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Cette enchère montre 18-19HL."
+      },
+      {
+        "texte": "2T",
+        "pourquoi": "Tu n’as que 4 trèfles. Ton jeu régulier se décrit mieux à SA."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
+      }
+    ],
+    "explication": "Pas de fit à cœur (3 cartes) et pas 4 piques à annoncer au palier de 1. Ton jeu est régulier avec 12-14H : la bonne redemande est 1SA.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A43",
+          "C": "V98",
+          "K": "A65",
+          "T": "R863"
+        }
+      },
+      "encheres": [
+        "1T",
+        "passe",
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-207df48d3120214ab9a3abd4",
+    "themes": [
+      "redemande-ouvreur",
+      "majeures"
+    ],
+    "titre": "Ouvreur après 1T - 1P : soutien à saut (3P, 18HLD)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "3P",
+    "mauvaisesReponses": [
+      {
+        "texte": "2P",
+        "pourquoi": "Cette enchère montre 12-16HLD. Tu es trop fort."
+      },
+      {
+        "texte": "4P",
+        "pourquoi": "Il faudrait 20-23HLD."
+      },
+      {
+        "texte": "2T",
+        "pourquoi": "Tu cacherais ton fit à pique."
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Ton jeu n’est pas régulier, et tu as un fit à pique."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "La réponse de 1P est forcing : tu dois reparler."
+      }
+    ],
+    "explication": "Vous avez au moins 8 piques à vous deux. Compte tes points HLD : 15H, 1 point pour le 5e trèfle et 2 points pour le singleton, soit 18HLD. Avec 17-19HLD, tu soutiens à saut : 3P.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AD83",
+          "C": "4",
+          "K": "A65",
+          "T": "RD863"
+        }
+      },
+      "encheres": [
+        "1T",
+        "passe",
+        "1P",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-2fc248a9748c90707c2e726d",
+    "themes": [
+      "redemande-ouvreur",
+      "majeures"
+    ],
+    "titre": "Ouvreur après 1T - 1C : montrer 4 piques, 18H (1P)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "1P",
+    "mauvaisesReponses": [
+      {
+        "texte": "2SA",
+        "pourquoi": "Tu as bien 18H et un jeu régulier, mais il faut d’abord montrer tes 4 piques."
+      },
+      {
+        "texte": "2C",
+        "pourquoi": "Tu n’as que 2 cartes à cœur."
+      },
+      {
+        "texte": "1SA",
+        "pourquoi": "Cette enchère montre 12-14H, et elle cacherait tes piques."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Ton partenaire n’a peut-être que 6 points, et tu cacherais tes piques."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
+      }
+    ],
+    "explication": "Pas de fit à cœur, mais tu as 4 piques à annoncer au palier de 1. Ton partenaire a peut-être aussi 4 piques : il faut chercher ce fit avant de parler à SA.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AD83",
+          "C": "R4",
+          "K": "A65",
+          "T": "RD83"
+        }
+      },
+      "encheres": [
+        "1T",
+        "passe",
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-3557d75d20ea39cd2256dffe",
+    "themes": [
+      "redemande-ouvreur",
+      "sans-atout"
+    ],
+    "titre": "Ouvreur après 1P - 1SA : aller à la manche (3SA, 20HL)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "3SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "P",
+        "pourquoi": "Même avec 6H en face, vous avez de quoi jouer la manche."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Inutile de proposer : ton partenaire passerait avec 6H, alors que la manche est déjà là."
+      },
+      {
+        "texte": "2P",
+        "pourquoi": "Tu montrerais un jeu bien plus faible, et ton partenaire n’a pas de fit à pique."
+      },
+      {
+        "texte": "4P",
+        "pourquoi": "Ton partenaire n’a pas 3 piques, sinon il aurait soutenu."
+      }
+    ],
+    "explication": "En disant 1SA, ton partenaire a montré 6-10H et pas de fit à pique. Tu as 20HL : même s’il est minimum, vous avez 26HL. La manche à 3SA demande 25HL.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AR843",
+          "C": "AV",
+          "K": "R85",
+          "T": "RV2"
+        }
+      },
+      "encheres": [
+        "1P",
+        "passe",
+        "1SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-0b47f7ca35fe467456fc5b2f",
+    "themes": [
+      "redemande-ouvreur",
+      "sans-atout"
+    ],
+    "titre": "Ouvreur après 1SA - 2SA : accepter la manche (3SA, 17H)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "3SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "P",
+        "pourquoi": "Tu passerais avec 15H. Ici, tu es maximum."
+      },
+      {
+        "texte": "4SA",
+        "pourquoi": "Vous avez au plus 26HL : bien trop peu pour un chelem."
+      },
+      {
+        "texte": "3C",
+        "pourquoi": "Ton partenaire a proposé de jouer à SA. Réponds à sa question : minimum ou maximum ?"
+      }
+    ],
+    "explication": "Avec 2SA, ton partenaire te demande si tu es minimum ou maximum. Tu as 17H, le maximum de ton ouverture de 1SA : accepte la manche.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV2",
+          "C": "A852",
+          "K": "R52",
+          "T": "RD3"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe",
+        "2SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-5464661a9232a46919fb503c",
+    "themes": [
+      "redemande-ouvreur",
+      "sans-atout"
+    ],
+    "titre": "Ouvreur après 1K - 1C : jeu régulier fort (2SA, 18HL)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "2SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "1SA",
+        "pourquoi": "Cette enchère montre 12-14H. Tu es trop fort."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Ton partenaire n’a peut-être que 6 points. Décris ton jeu, il décidera."
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "Tu montrerais un jeu minimum."
+      },
+      {
+        "texte": "2C",
+        "pourquoi": "Tu n’as que 3 cartes à cœur, et ton jeu est trop fort pour cette enchère."
+      },
+      {
+        "texte": "1P",
+        "pourquoi": "Il faudrait 4 cartes à pique."
+      }
+    ],
+    "explication": "Pas de fit à cœur et pas 4 piques à annoncer. Ton jeu est régulier et tu as 17H et 1 point de longueur, soit 18HL. Avec 18-19HL, la bonne redemande est 2SA.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A43",
+          "C": "R98",
+          "K": "AR653",
+          "T": "R6"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-81a5ef09441f3f2f7e91e0cc",
+    "themes": [
+      "redemande-ouvreur",
+      "sans-atout"
+    ],
+    "titre": "Ouvreur après 1K - 2SA : accepter la manche (3SA, 14HL)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "3SA",
+    "mauvaisesReponses": [
+      {
+        "texte": "P",
+        "pourquoi": "Avec 14HL en face de 11H, vous avez exactement les 25HL de la manche."
+      },
+      {
+        "texte": "3K",
+        "pourquoi": "La manche est là : mieux vaut 9 levées à SA que de s’arrêter à carreau."
+      },
+      {
+        "texte": "4SA",
+        "pourquoi": "Vous avez environ 25HL : bien trop peu pour un chelem."
+      },
+      {
+        "texte": "5K",
+        "pourquoi": "La manche à SA demande 9 levées, celle à carreau 11."
+      }
+    ],
+    "explication": "Avec 2SA, ton partenaire a montré 11H, un jeu régulier et pas de majeure 4e. Tu as 14HL : vous avez 25HL, juste ce qu’il faut pour 3SA.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A43",
+          "C": "R98",
+          "K": "AD653",
+          "T": "96"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "2SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-4e745450ee7a82b0bd60f4bc",
+    "themes": [
+      "redemande-ouvreur",
+      "majeures"
+    ],
+    "titre": "Ouvreur après 1T - 1C : montrer 4 piques, 12H (1P)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "1P",
+    "mauvaisesReponses": [
+      {
+        "texte": "1SA",
+        "pourquoi": "Tu cacherais tes 4 piques. Ton partenaire en a peut-être 4 aussi."
+      },
+      {
+        "texte": "2C",
+        "pourquoi": "Tu n’as que 2 cartes à cœur."
+      },
+      {
+        "texte": "2T",
+        "pourquoi": "Tu n’as que 4 trèfles, et tu cacherais tes piques."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
+      }
+    ],
+    "explication": "Pas de fit à cœur, mais 4 cartes à pique que tu peux annoncer au palier de 1. On cherche toujours un fit en majeure avant de parler à SA.",
+    "difficulte": 1,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV93",
+          "C": "84",
+          "K": "A65",
+          "T": "R863"
+        }
+      },
+      "encheres": [
+        "1T",
+        "passe",
+        "1C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-4515bc9f99bcc6b34b39a44d",
+    "themes": [
+      "redemande-ouvreur",
+      "majeures"
+    ],
+    "titre": "Ouvreur après 1K - 1P : soutien à la manche (4P, 21HLD)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "4P",
+    "mauvaisesReponses": [
+      {
+        "texte": "2P",
+        "pourquoi": "Cette enchère montre 12-16HLD. Tu es beaucoup trop fort."
+      },
+      {
+        "texte": "3P",
+        "pourquoi": "Cette enchère montre 17-19HLD, et ton partenaire pourrait passer."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Tu as un fit à pique et un singleton : joue à pique."
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "Tu cacherais ton fit et ta force."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "La réponse de 1P est forcing : tu dois reparler."
+      }
+    ],
+    "explication": "Vous avez au moins 8 piques à vous deux. Compte tes points HLD : 18H, 1 point pour le 5e carreau et 2 points pour le singleton, soit 21HLD. Avec 20-23HLD, tu vas droit à la manche, même si ton partenaire est faible.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AR43",
+          "C": "A98",
+          "K": "AR652",
+          "T": "3"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "1P",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-1eb5500fed5a3b8033f0812b",
+    "themes": [
+      "redemande-ouvreur",
+      "majeures"
+    ],
+    "titre": "Ouvreur après 1C - 3SA : préférer jouer à cœur (4C)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "4C",
+    "mauvaisesReponses": [
+      {
+        "texte": "P",
+        "pourquoi": "Avec un fit de 8 cartes, la manche à cœur est plus sûre que 3SA."
+      },
+      {
+        "texte": "4P",
+        "pourquoi": "Ton partenaire n’a pas 4 piques, sinon il les aurait annoncés."
+      },
+      {
+        "texte": "5C",
+        "pourquoi": "La manche à cœur est à 4C. Inutile de monter plus haut."
+      },
+      {
+        "texte": "6C",
+        "pourquoi": "Vous n’avez pas assez de points pour un chelem."
+      }
+    ],
+    "explication": "Avec 3SA, ton partenaire a montré 12-14H et un jeu régulier : il a donc au moins 2 cœurs. Avec tes 6 cartes, vous avez un fit de 8 cartes. Avec un fit en majeure, mieux vaut jouer à cœur qu’à SA.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A62",
+          "C": "ADV852",
+          "K": "52",
+          "T": "63"
+        }
+      },
+      "encheres": [
+        "1C",
+        "passe",
+        "3SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-13d27a2e0180db5b12b555c1",
+    "themes": [
+      "redemande-ouvreur",
+      "sans-atout"
+    ],
+    "titre": "Ouvreur après 1SA - 4SA : refuser le chelem (15H)",
+    "question": "Quelle est ta redemande ?",
+    "reponse": "P",
+    "mauvaisesReponses": [
+      {
+        "texte": "6SA",
+        "pourquoi": "Il faudrait être maximum, avec 17HL. Ici, tu es minimum."
+      },
+      {
+        "texte": "5SA",
+        "pourquoi": "Tu refuses le chelem : reste où tu es."
+      },
+      {
+        "texte": "5C",
+        "pourquoi": "Ton partenaire ne demande pas tes As : il demande si tu es minimum ou maximum."
+      }
+    ],
+    "explication": "Juste après 1SA, l’enchère de 4SA propose un petit chelem si tu es maximum. Avec 15H, tu es minimum : tu passes.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV2",
+          "C": "A852",
+          "K": "R52",
+          "T": "R73"
+        }
+      },
+      "encheres": [
+        "1SA",
+        "passe",
+        "4SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-0aefd26ae7efeb37f85409a3",
+    "themes": [
+      "deuxieme-enchere-repondant",
+      "majeures"
+    ],
+    "titre": "Répondant après 1K - 1C - 1P : aller à la manche (4P)",
+    "question": "Quelle est ta deuxième enchère ?",
+    "reponse": "4P",
+    "mauvaisesReponses": [
+      {
+        "texte": "2P",
+        "pourquoi": "Cette enchère montre 6-10HLD. Tu es trop fort."
+      },
+      {
+        "texte": "3P",
+        "pourquoi": "Cette enchère montre 11-12HLD. Tu es trop fort."
+      },
+      {
+        "texte": "2C",
+        "pourquoi": "Tu n’as que 4 cartes à cœur, et le fit est à pique."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Avec un fit à pique et une chicane, joue à l’atout."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec 15HLD et un fit, la manche est là."
+      }
+    ],
+    "explication": "Ton partenaire annonce 4 piques et tu en as 4 aussi : voilà le fit. Tu as 11H, 1 point pour le 5e trèfle et 3 points pour la chicane, soit 15HLD. Avec 13-15HLD, tu vas à la manche.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "AV93",
+          "C": "D653",
+          "K": "",
+          "T": "RV872"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "1C",
+        "passe",
+        "1P",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-135e98cf5bd7b8b3fff016ca",
+    "themes": [
+      "deuxieme-enchere-repondant",
+      "majeures"
+    ],
+    "titre": "Répondant après 1K - 1C - 2SA : jouer la manche à cœur (4C)",
+    "question": "Quelle est ta deuxième enchère ?",
+    "reponse": "4C",
+    "mauvaisesReponses": [
+      {
+        "texte": "3SA",
+        "pourquoi": "Vous avez un fit de 8 cartes à cœur, et ton singleton est dangereux à SA."
+      },
+      {
+        "texte": "P",
+        "pourquoi": "Avec les 18-19HL de ton partenaire, la manche est là."
+      },
+      {
+        "texte": "3P",
+        "pourquoi": "Tu n’as que 3 cartes à pique, et le fit à cœur est déjà trouvé."
+      },
+      {
+        "texte": "6C",
+        "pourquoi": "Vous n’avez pas assez de points pour un chelem."
+      }
+    ],
+    "explication": "Avec 2SA, ton partenaire a montré un jeu régulier de 18-19HL : il a donc au moins 2 cœurs. Avec tes 6 cartes, vous avez un fit de 8 cartes et largement les points de la manche. Choisis 4C.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "D32",
+          "C": "RD9865",
+          "K": "952",
+          "T": "7"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "1C",
+        "passe",
+        "2SA",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-081f748749cc8a89e061bf21",
+    "themes": [
+      "deuxieme-enchere-repondant",
+      "majeures"
+    ],
+    "titre": "Répondant après 1K - 1C - 3C : refuser la manche (7HLD)",
+    "question": "Quelle est ta deuxième enchère ?",
+    "reponse": "P",
+    "mauvaisesReponses": [
+      {
+        "texte": "4C",
+        "pourquoi": "Même si ton partenaire est maximum, vous n’avez que 26HLD."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Vous n’avez pas les points de la manche, et le fit est à cœur."
+      },
+      {
+        "texte": "3P",
+        "pourquoi": "Le fit à cœur est trouvé, inutile de chercher ailleurs."
+      }
+    ],
+    "explication": "Le soutien à 3C montre 17-19HLD et propose la manche. Tu as 6H et 1 point pour le doubleton, soit 7HLD : vous avez entre 24 et 26HLD. C’est trop peu, tu refuses la proposition.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "V532",
+          "C": "RD65",
+          "K": "92",
+          "T": "754"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "1C",
+        "passe",
+        "3C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-d887dfdaf3f385b11f14e89a",
+    "themes": [
+      "deuxieme-enchere-repondant",
+      "majeures"
+    ],
+    "titre": "Répondant après 1C - 2C - 3C : accepter la manche (10HLD)",
+    "question": "Quelle est ta deuxième enchère ?",
+    "reponse": "4C",
+    "mauvaisesReponses": [
+      {
+        "texte": "P",
+        "pourquoi": "Avec 10HLD, tu es maximum pour ton soutien à 2C : accepte la proposition."
+      },
+      {
+        "texte": "3SA",
+        "pourquoi": "Avec un fit à cœur et un doubleton, mieux vaut jouer à cœur."
+      },
+      {
+        "texte": "3P",
+        "pourquoi": "Le fit à cœur est trouvé, inutile de chercher ailleurs."
+      },
+      {
+        "texte": "6C",
+        "pourquoi": "Vous n’avez pas assez de points pour un chelem."
+      }
+    ],
+    "explication": "Avec 3C, ton partenaire montre 17-19HLD et te demande si tu es minimum ou maximum. Tu as 9H et 1 point pour le doubleton, soit 10HLD : vous avez entre 27 et 29HLD. La manche est là.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A532",
+          "C": "RD6",
+          "K": "92",
+          "T": "7542"
+        }
+      },
+      "encheres": [
+        "1C",
+        "passe",
+        "2C",
+        "passe",
+        "3C",
+        "passe"
+      ]
+    }
+  },
+  {
+    "id": "fiche-bbf6b99a804addc9003977d5",
+    "themes": [
+      "deuxieme-enchere-repondant",
+      "majeures"
+    ],
+    "titre": "Répondant après 1K - 1C - 2C : proposer la manche (3C)",
+    "question": "Quelle est ta deuxième enchère ?",
+    "reponse": "3C",
+    "mauvaisesReponses": [
+      {
+        "texte": "P",
+        "pourquoi": "Avec 12HLD, la manche est encore possible si ton partenaire est maximum."
+      },
+      {
+        "texte": "4C",
+        "pourquoi": "Il faudrait 13-15HLD pour aller seul à la manche."
+      },
+      {
+        "texte": "2P",
+        "pourquoi": "Le fit à cœur est trouvé, inutile de chercher ailleurs."
+      },
+      {
+        "texte": "2SA",
+        "pourquoi": "Avec un fit à cœur et une chicane, joue à l’atout."
+      }
+    ],
+    "explication": "Ton partenaire a montré 4 cœurs et 12-16HLD. Tu as 8H, 1 point pour le 5e trèfle et 3 points pour la chicane, soit 12HLD. Avec 11-12HLD, tu proposes la manche en disant 3C : il continuera s’il est maximum.",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "N",
+      "vulnerabilite": "personne",
+      "mains": {
+        "S": {
+          "P": "A963",
+          "C": "D653",
+          "K": "",
+          "T": "D9872"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "1C",
+        "passe",
+        "2C",
+        "passe"
+      ]
+    }
+  },
+  {
     "id": "ouv-002",
     "themes": [
       "ouvertures",
@@ -486,321 +2387,5 @@
     ],
     "explication": "On ouvre d'1c ou d'1p avec au moins 5 cartes dans la couleur : c'est la majeure cinquième.",
     "difficulte": 1
-  },
-  {
-    "id": "ouv-003",
-    "themes": [
-      "ouvertures"
-    ],
-    "question": "Tu as 13 points d'honneur, 4 cartes à carreau, 4 cartes à trèfle et pas de majeure cinquième. Quelle est ton ouverture ?",
-    "reponse": "1K",
-    "mauvaisesReponses": [
-      {
-        "texte": "1T",
-        "pourquoi": "On ouvre 1T avec trois cartes dans chaque mineure."
-      },
-      {
-        "texte": "1SA",
-        "pourquoi": "1SA demande 15 à 17 points d'honneur."
-      }
-    ],
-    "explication": "Sans majeure cinquième, on ouvre d'une mineure : avec deux mineures de 4 cartes, on ouvre 1K ; avec deux mineures de 3 cartes, 1T.",
-    "difficulte": 1,
-    "motsCles": [
-      "mineure"
-    ],
-    "jeu": {
-      "donneur": "S",
-      "mains": {
-        "S": {
-          "P": "R72",
-          "C": "D5",
-          "K": "AV63",
-          "T": "R984"
-        }
-      }
-    }
-  },
-  {
-    "id": "ouv-004",
-    "themes": [
-      "ouvertures"
-    ],
-    "question": "Tu as 20 points d'honneur et une main régulière. Quelle est ton ouverture ?",
-    "reponse": "2SA",
-    "mauvaisesReponses": [
-      {
-        "texte": "1SA",
-        "pourquoi": "1SA montre seulement 15 à 17 points d'honneur."
-      },
-      {
-        "texte": "2T",
-        "pourquoi": "2T est réservé aux mains plus fortes."
-      }
-    ],
-    "explication": "En SEF, l'ouverture de 2 SA montre une main régulière de 20 à 21 points d'honneur.",
-    "difficulte": 2,
-    "motsCles": [
-      "sans-atout"
-    ]
-  },
-  {
-    "id": "sa-001",
-    "themes": [
-      "reponses-1sa",
-      "conventions"
-    ],
-    "question": "Ton partenaire ouvre d'1 SA. Tu as 9 points d'honneur et 4 cartes à cœur. Que dis-tu ?",
-    "reponse": "2T",
-    "mauvaisesReponses": [
-      {
-        "texte": "2K",
-        "pourquoi": "C'est le Texas : il promet 5 cartes à cœur."
-      },
-      {
-        "texte": "3SA",
-        "pourquoi": "Tu risques de manquer un fit 4-4 à cœur."
-      }
-    ],
-    "explication": "2T, c'est le Stayman : il demande à l'ouvreur s'il possède une majeure quatrième. Avec au moins 8 points et une majeure de 4 cartes, on cherche ainsi un fit 4-4 en majeure.",
-    "difficulte": 2,
-    "motsCles": [
-      "Stayman",
-      "sans-atout"
-    ],
-    "jeu": {
-      "donneur": "N",
-      "vulnerabilite": "personne",
-      "mains": {
-        "S": {
-          "P": "D84",
-          "C": "R1062",
-          "K": "A73",
-          "T": "952"
-        }
-      },
-      "encheres": [
-        "1SA",
-        "passe"
-      ]
-    }
-  },
-  {
-    "id": "sa-002",
-    "themes": [
-      "reponses-1sa",
-      "conventions"
-    ],
-    "question": "Ton partenaire ouvre d'1 SA. Tu as 6 points d'honneur et 5 cartes à cœur. Que dis-tu ?",
-    "reponse": "2K",
-    "mauvaisesReponses": [
-      {
-        "texte": "2C",
-        "pourquoi": "C'est le Texas pour les piques."
-      },
-      {
-        "texte": "2T",
-        "pourquoi": "C'est le Stayman, qui sert à chercher un fit 4-4."
-      },
-      {
-        "texte": "Passe",
-        "pourquoi": "Avec 5 cartes à cœur, il vaut en général mieux jouer à cœur."
-      }
-    ],
-    "explication": "2K, c'est le Texas pour les cœurs : on annonce la couleur juste en dessous de sa majeure. L'ouvreur répond 2C, et c'est lui qui jouera le contrat : sa main forte reste cachée.",
-    "difficulte": 2,
-    "motsCles": [
-      "Texas",
-      "sans-atout"
-    ],
-    "jeu": {
-      "donneur": "N",
-      "vulnerabilite": "NS",
-      "mains": {
-        "S": {
-          "P": "75",
-          "C": "RV863",
-          "K": "D42",
-          "T": "952"
-        }
-      },
-      "encheres": [
-        "1SA",
-        "passe"
-      ]
-    }
-  },
-  {
-    "id": "sa-003",
-    "themes": [
-      "reponses-1sa",
-      "conventions"
-    ],
-    "question": "Après 1 SA – 2T (Stayman), l'ouvreur répond 2K. Que signifie cette réponse ?",
-    "reponse": "Pas de majeure quatrième",
-    "mauvaisesReponses": [
-      {
-        "texte": "4 cartes à carreau",
-        "pourquoi": "La réponse 2K ne dit rien des carreaux."
-      },
-      {
-        "texte": "Une main minimum",
-        "pourquoi": "La réponse 2K ne dit rien de la force de l'ouvreur."
-      }
-    ],
-    "explication": "Après le Stayman, 2K veut dire que l'ouvreur n'a pas de majeure quatrième : ni 4 cartes à cœur, ni 4 cartes à pique.",
-    "difficulte": 1,
-    "motsCles": [
-      "Stayman"
-    ],
-    "jeu": {
-      "donneur": "N",
-      "encheres": [
-        "1SA",
-        "passe",
-        "2T",
-        "passe",
-        "2K"
-      ]
-    }
-  },
-  {
-    "id": "ent-001",
-    "themes": [
-      "entames"
-    ],
-    "question": "Contre un contrat à Sans-Atout, sans séquence d'honneurs, quelle carte entames-tu dans ta couleur la plus longue ?",
-    "reponse": "La quatrième meilleure",
-    "mauvaisesReponses": [
-      {
-        "texte": "La plus forte",
-        "pourquoi": "Sans séquence, tu gaspilles un honneur."
-      },
-      {
-        "texte": "La deuxième meilleure",
-        "pourquoi": "Elle renseigne mal ton partenaire sur ta longueur."
-      }
-    ],
-    "explication": "La quatrième meilleure aide le partenaire à compter la couleur et à comprendre où sont les honneurs.",
-    "difficulte": 1,
-    "motsCles": [
-      "entame",
-      "sans-atout"
-    ]
-  },
-  {
-    "id": "ent-002",
-    "themes": [
-      "entames"
-    ],
-    "question": "Contre un contrat à la couleur, faut-il entamer le 5 avec A-8-5 dans cette couleur ?",
-    "reponse": "Non",
-    "mauvaisesReponses": [
-      {
-        "texte": "Oui",
-        "pourquoi": "Tu risques d'offrir une levée au Roi du déclarant."
-      }
-    ],
-    "explication": "À la couleur, on évite d'entamer sous un As : cela peut offrir une levée au Roi du déclarant, et l'As risque ensuite d'être coupé.",
-    "difficulte": 2,
-    "motsCles": [
-      "entame",
-      "atout"
-    ]
-  },
-  {
-    "id": "ent-003",
-    "themes": [
-      "entames"
-    ],
-    "question": "Les enchères ont été 1 SA – 3 SA. Tu es en Ouest. Quelle est ton entame ?",
-    "reponse": "Le Roi de pique",
-    "mauvaisesReponses": [
-      {
-        "texte": "Le 7 de pique",
-        "pourquoi": "La quatrième meilleure se joue quand on n'a pas de séquence."
-      },
-      {
-        "texte": "L'As de trèfle",
-        "pourquoi": "Tu abandonnes ta couleur longue."
-      }
-    ],
-    "explication": "Avec une séquence d'honneurs (R-D-V), on entame la tête de séquence : le Roi.",
-    "difficulte": 1,
-    "motsCles": [
-      "entame",
-      "séquence",
-      "sans-atout"
-    ],
-    "jeu": {
-      "donneur": "S",
-      "vulnerabilite": "EO",
-      "mains": {
-        "O": {
-          "P": "RDV73",
-          "C": "854",
-          "K": "962",
-          "T": "A4"
-        }
-      },
-      "encheres": [
-        "1SA",
-        "passe",
-        "3SA",
-        "passe",
-        "passe",
-        "passe"
-      ]
-    }
-  },
-  {
-    "id": "ent-004",
-    "themes": [
-      "entames"
-    ],
-    "question": "Contre 4 Piques, ton partenaire entame le Roi de cœur et le déclarant prend de l'As. Que possède ton partenaire à cœur, en plus du Roi ?",
-    "reponse": "La Dame de cœur",
-    "mauvaisesReponses": [
-      {
-        "texte": "L'As de cœur",
-        "pourquoi": "Le déclarant vient de le jouer."
-      },
-      {
-        "texte": "Rien : c'est un singleton",
-        "pourquoi": "Le Roi montre une séquence."
-      }
-    ],
-    "explication": "Contre un contrat à la couleur, on entame le Roi d'une séquence d'honneurs. Ici, le déclarant prend de l'As : le partenaire a donc la Dame.",
-    "difficulte": 2,
-    "motsCles": [
-      "entame",
-      "séquence"
-    ],
-    "jeu": {
-      "donneur": "S",
-      "vulnerabilite": "tous",
-      "mains": {
-        "N": {
-          "P": "R1083",
-          "C": "742",
-          "K": "AD5",
-          "T": "R62"
-        }
-      },
-      "encheres": [
-        "1P",
-        "passe",
-        "4P",
-        "passe",
-        "passe",
-        "passe"
-      ],
-      "entame": "CR",
-      "cartesJouees": [
-        "C4",
-        "C9",
-        "CA"
-      ]
-    }
   }
 ]
