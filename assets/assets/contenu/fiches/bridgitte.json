@@ -212,7 +212,7 @@
           "P": "RV",
           "C": "ADV42",
           "K": "654",
-          "T": "75"
+          "T": "V7"
         }
       }
     }
@@ -360,8 +360,17 @@
       {
         "texte": "1sa",
         "pourquoi": "Ici tu as trop de points HL il aurait fallu 15-17hl"
+      },
+      {
+        "texte": "2T",
+        "pourquoi": "Tu n'as pas assez de points. Pour ouvrir de 2T il aurait fallu avoir 22-23hl"
+      },
+      {
+        "texte": "2K",
+        "pourquoi": "Tu n'as pas assez de points. Pour ouvrir de 2T il aurait fallu avoir 24+hl"
       }
     ],
+    "explication": "Pour ouvrir de 2SA il faut un jeu régulier sans majeure 5ème de 20-21hl c'est exactement le cas ici",
     "difficulte": 1,
     "jeu": {
       "mains": {
