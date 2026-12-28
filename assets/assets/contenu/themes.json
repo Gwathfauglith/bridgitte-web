@@ -18,5 +18,17 @@
     "id": "entames",
     "nom": "Entames",
     "description": "Choisir la première carte contre un contrat adverse."
+  },
+  {
+    "id": "majeures",
+    "nom": "Majeures"
+  },
+  {
+    "id": "mineures",
+    "nom": "Mineures"
+  },
+  {
+    "id": "sans-atout",
+    "nom": "Sans-atout"
   }
 ]

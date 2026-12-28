@@ -2,7 +2,8 @@
   {
     "id": "anthony-xy867g6h",
     "themes": [
-      "ouvertures"
+      "ouvertures",
+      "mineures"
     ],
     "titre": "Jeu régulier 12 - 14 hl ouverture de 1K",
     "question": "Quelle est ton ouverture ?",
@@ -45,7 +46,8 @@
   {
     "id": "fiche-6lc43hn8",
     "themes": [
-      "ouvertures"
+      "ouvertures",
+      "mineures"
     ],
     "titre": "Jeu régulier 12-14 HL ouverture de 1T",
     "question": "Quelle est ton ouverture ?",
@@ -88,7 +90,8 @@
   {
     "id": "fiche-u3a7l2ky",
     "themes": [
-      "ouvertures"
+      "ouvertures",
+      "sans-atout"
     ],
     "titre": "Jeu régulier 15-17 HL ouverture de 1SA",
     "question": "Quelle est ton ouverture ?",
@@ -131,7 +134,8 @@
   {
     "id": "fiche-t3azs1oi",
     "themes": [
-      "ouvertures"
+      "ouvertures",
+      "majeures"
     ],
     "titre": "Ouverture de 1p avec 12-14hl",
     "question": "Quelle est ton ouverture ?",
@@ -173,7 +177,8 @@
   {
     "id": "fiche-kh8ntw8m",
     "themes": [
-      "ouvertures"
+      "ouvertures",
+      "majeures"
     ],
     "titre": "Ouverture de 1c avec 12-14hl",
     "question": "Quelle est ton ouverture ?",
@@ -252,9 +257,210 @@
     }
   },
   {
+    "id": "fiche-v6h737l5",
+    "themes": [
+      "ouvertures",
+      "majeures"
+    ],
+    "titre": "Ouverture avec les 2 majeures 5ème",
+    "question": "Quelle est ton ouverture ?",
+    "reponse": "1p",
+    "mauvaisesReponses": [
+      {
+        "texte": "1c"
+      },
+      {
+        "texte": "1k",
+        "pourquoi": "Avec les deux majeures 5ème il serait dommage d'ouvrir d'une mineure "
+      },
+      {
+        "texte": "1t",
+        "pourquoi": "Avec les deux majeures 5ème il serait dommage d'ouvrir d'une mineure "
+      },
+      {
+        "texte": "1sa"
+      }
+    ],
+    "explication": "Avec les deux majeures 5ème, on ouvre de la plus chère donc pique",
+    "difficulte": 1,
+    "jeu": {
+      "mains": {
+        "S": {
+          "P": "V7543",
+          "C": "ADV42",
+          "K": "6",
+          "T": "AD"
+        }
+      }
+    }
+  },
+  {
+    "id": "fiche-9ijnbrbx",
+    "themes": [
+      "ouvertures",
+      "mineures"
+    ],
+    "titre": "Jeu régulier de 12-14h sans majeures 5ème",
+    "question": "Quelle est ton ouverture ?",
+    "reponse": "1k",
+    "mauvaisesReponses": [
+      {
+        "texte": "1t"
+      },
+      {
+        "texte": "1c",
+        "pourquoi": "Il faudrait avoir 5 cartes à coeur "
+      },
+      {
+        "texte": "1p",
+        "pourquoi": "Il faudrait avoir 5 cartes à pique "
+      },
+      {
+        "texte": "1sa",
+        "pourquoi": "On a bien un jeu régulier mais il faudrait avoir 15-17hl pour ouvrir de 1sa"
+      }
+    ],
+    "explication": "Avec 4 cartes dans les 2 mineures on ouvre de 1k",
+    "difficulte": 1,
+    "jeu": {
+      "mains": {
+        "S": {
+          "P": "AD4",
+          "C": "V4",
+          "K": "DV65",
+          "T": "D754"
+        }
+      }
+    }
+  },
+  {
+    "id": "fiche-3amhnzbm",
+    "themes": [
+      "ouvertures",
+      "sans-atout"
+    ],
+    "titre": "Jeu régulier sans majeure 5ème de 20-21h",
+    "question": "Quelle est ton ouverture ?",
+    "reponse": "2sa",
+    "mauvaisesReponses": [
+      {
+        "texte": "1k",
+        "pourquoi": "Si tu avais 18-19hl cela serait la bonne enchère. "
+      },
+      {
+        "texte": "1T",
+        "pourquoi": "Cette enchère aurait pu être envisagée avec 18-19hl mais ici tu as trop de points HL et de toute façon avec les mineures 4-4 on aurait plutôt ouvert de 1k"
+      },
+      {
+        "texte": "1c"
+      },
+      {
+        "texte": "1p"
+      },
+      {
+        "texte": "1sa",
+        "pourquoi": "Ici tu as trop de points HL il aurait fallu 15-17hl"
+      }
+    ],
+    "difficulte": 1,
+    "jeu": {
+      "mains": {
+        "S": {
+          "P": "AD4",
+          "C": "A4",
+          "K": "DV65",
+          "T": "AR54"
+        }
+      }
+    }
+  },
+  {
+    "id": "fiche-xjvklo53",
+    "themes": [
+      "ouvertures",
+      "sans-atout"
+    ],
+    "titre": "Jeu régulier sans majeure 5ème de 18-19hl",
+    "question": "Quelle est ton ouverture ?",
+    "reponse": "1t",
+    "mauvaisesReponses": [
+      {
+        "texte": "1k",
+        "pourquoi": "Avec 3 cartes dans les deux mineures on n'ouvre pas de 1k"
+      },
+      {
+        "texte": "1sa",
+        "pourquoi": "Tu as trop de points, pour ouvrir de 1sa il faudrait que tu es 15-17hl"
+      },
+      {
+        "texte": "2sa",
+        "pourquoi": "Tu n'as pas assez de points, pour ouvrir de 2sa il faudrait avoir 20-21hl"
+      },
+      {
+        "texte": "1c"
+      },
+      {
+        "texte": "1p"
+      }
+    ],
+    "explication": "Avec 18-19hl on ouvre de la mineure la plus longue puis en redemande on dit 2SA. En cas d'égalité de longueur, avec 3-3 on ouvre de t (astuce de Bridgitte, le trèfle a 3 feuilles)",
+    "difficulte": 1,
+    "jeu": {
+      "mains": {
+        "S": {
+          "P": "ADV2",
+          "C": "A54",
+          "K": "DV6",
+          "T": "RV4"
+        }
+      }
+    }
+  },
+  {
+    "id": "fiche-y9cs5laa",
+    "themes": [
+      "ouvertures",
+      "sans-atout"
+    ],
+    "titre": "Ouverture de jeux réguliers sans majeure 5ème avec 18-19hl",
+    "question": "Quelle est ton ouverture ?",
+    "reponse": "1K",
+    "mauvaisesReponses": [
+      {
+        "texte": "1SA",
+        "pourquoi": "Ici tu as trop de points pour ouvrir de 1SA il faudrait avoir 15-17hl"
+      },
+      {
+        "texte": "1T",
+        "pourquoi": "Il faut effectivement ouvrir d'une mineure mais de la plus longue"
+      },
+      {
+        "texte": "1C",
+        "pourquoi": "Il faudrait avoir 5 cartes à c pour ouvrir de 1c"
+      },
+      {
+        "texte": "1P",
+        "pourquoi": "Il faudrait avoir 5 cartes à p pour ouvrir de 1p"
+      }
+    ],
+    "explication": "Avec 18-19hl et un jeu régulier sans majeure 5ème on ouvre de la mineure la plus longue puis on annoncera 2SA lors de la redemande",
+    "difficulte": 1,
+    "jeu": {
+      "mains": {
+        "S": {
+          "P": "RDV4",
+          "C": "RDV4",
+          "K": "D54",
+          "T": "A5"
+        }
+      }
+    }
+  },
+  {
     "id": "ouv-002",
     "themes": [
-      "ouvertures"
+      "ouvertures",
+      "majeures"
     ],
     "titre": "Longueur minimale pour une ouverture de 1c ou 1p",
     "question": "Quelle est la longueur minimale pour ouvrir d'1c ou d'1p ?",
