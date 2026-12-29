@@ -212,7 +212,7 @@
           "P": "RV",
           "C": "ADV42",
           "K": "654",
-          "T": "V7"
+          "T": "V87"
         }
       }
     }
@@ -251,7 +251,7 @@
           "P": "RV",
           "C": "ADV42",
           "K": "654",
-          "T": "75"
+          "T": "875"
         }
       }
     }
@@ -705,14 +705,6 @@
       {
         "texte": "5SA",
         "pourquoi": "Il faudrait être sûr du petit chelem, ce qui n’est pas le cas si ton partenaire est minimum."
-      },
-      {
-        "texte": "2SA",
-        "pourquoi": "Cette enchère propose la manche avec environ 8HL. Tu es bien plus fort."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "Avec au moins 32HL dans la ligne, il faut jouer au moins la manche."
       }
     ],
     "explication": "Ton partenaire a 15-17HL et toi 17HL : vous avez entre 32 et 34HL. Le petit chelem demande 33HL, il est donc possible mais pas certain. 4SA le propose : ton partenaire dira 6SA s’il est maximum et passera s’il est minimum.",
@@ -755,10 +747,6 @@
       {
         "texte": "7SA",
         "pourquoi": "Il faut 37HL. Vous ne les avez que si ton partenaire est maximum."
-      },
-      {
-        "texte": "3SA",
-        "pourquoi": "Tu es bien trop fort : au moins 35HL dans la ligne, c’est un chelem."
       }
     ],
     "explication": "Avec les 15-17HL de ton partenaire, vous avez entre 35 et 37HL. Le petit chelem (33HL) est certain et le grand chelem (37HL) est possible. 5SA demande à ton partenaire de choisir entre 6SA et 7SA.",
@@ -799,10 +787,6 @@
         "pourquoi": "Cette enchère cherche le grand chelem, mais vous aurez au plus 35HL sur les 37HL nécessaires."
       },
       {
-        "texte": "7SA",
-        "pourquoi": "Il faut 37HL pour le grand chelem. Vous en avez au plus 35."
-      },
-      {
         "texte": "3SA",
         "pourquoi": "Tu manquerais un petit chelem certain."
       }
@@ -840,16 +824,12 @@
         "pourquoi": "Avec seulement 5HL, vous avez déjà les 25HL de la manche."
       },
       {
+        "texte": "3K",
+        "pourquoi": "Attention, 3K est un Texas : il annonce des cœurs."
+      },
+      {
         "texte": "4SA",
         "pourquoi": "Cette enchère propose un petit chelem. Vous en êtes loin."
-      },
-      {
-        "texte": "5K",
-        "pourquoi": "La manche à SA demande 9 levées, celle à carreau 11 : 3SA est bien plus facile."
-      },
-      {
-        "texte": "6SA",
-        "pourquoi": "Il faudrait 33HL dans la ligne, vous en avez au plus 26."
       }
     ],
     "explication": "L’ouverture de 2SA montre 20-21HL. Avec tes 5HL, vous avez 25 ou 26HL : la manche est certaine et le chelem impossible. Attention à ne pas passer parce que tu te trouves faible !",
@@ -891,10 +871,6 @@
       {
         "texte": "5SA",
         "pourquoi": "Il faudrait être sûr du petit chelem et espérer le grand."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "Avec au moins 32HL dans la ligne, il faut jouer au moins la manche."
       }
     ],
     "explication": "Ton partenaire a 20-21HL et toi 12HL : vous avez 32 ou 33HL. Le petit chelem demande 33HL : 4SA le propose, et ton partenaire dira 6SA s’il est maximum.",
@@ -935,16 +911,8 @@
         "pourquoi": "Le soutien à saut montre 11-12HLD. Tu es trop fort."
       },
       {
-        "texte": "1P",
-        "pourquoi": "Il faudrait 4 cartes à pique, et surtout tu as déjà trouvé un fit à cœur."
-      },
-      {
-        "texte": "3SA",
-        "pourquoi": "Avec un fit en majeure et un singleton, mieux vaut jouer à cœur."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "Avec un fit et 15HLD, tu as largement de quoi jouer la manche."
+        "texte": "2T",
+        "pourquoi": "Le fit à cœur passe d’abord. Pas besoin de montrer tes trèfles."
       }
     ],
     "explication": "Ton partenaire a au moins 5 cœurs et toi 4 : vous êtes fittés. Compte alors tes points HLD : 10H, 1 point de longueur et 4 points de distribution, soit 15HLD. Avec 13-15HLD, tu sautes directement à la manche.",
@@ -981,20 +949,12 @@
         "pourquoi": "Il faudrait 11-12HLD."
       },
       {
-        "texte": "4P",
-        "pourquoi": "Il faudrait 13-15HLD."
-      },
-      {
         "texte": "1SA",
         "pourquoi": "Avec 3 cartes à pique, tu as un fit : il faut le dire."
       },
       {
         "texte": "2C",
         "pourquoi": "Changer de couleur au palier de 2 demande au moins 11H. Et le fit à pique passe d’abord."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "Dès 6HLD avec un fit, tu dois soutenir ton partenaire."
       }
     ],
     "explication": "Ton partenaire a au moins 5 piques et toi 3 : vous avez un fit de 8 cartes. Tu as 10H et aucune distribution, soit 10HLD. C’est le soutien simple, de 6 à 10HLD.",
@@ -1033,10 +993,6 @@
       {
         "texte": "2C",
         "pourquoi": "Il faudrait au moins 3 cartes à cœur pour soutenir."
-      },
-      {
-        "texte": "2K",
-        "pourquoi": "Changer de couleur au palier de 2 demande au moins 11H."
       },
       {
         "texte": "P",
@@ -1081,10 +1037,6 @@
         "pourquoi": "Il faudrait au moins 3 cartes à pique pour soutenir."
       },
       {
-        "texte": "2SA",
-        "pourquoi": "Cette enchère montre 11H avec un jeu régulier."
-      },
-      {
         "texte": "P",
         "pourquoi": "À partir de 6 points, tu dois répondre."
       }
@@ -1127,10 +1079,6 @@
         "pourquoi": "D’après le compte des points, il faudrait 13-15HLD."
       },
       {
-        "texte": "1SA",
-        "pourquoi": "Avec 5 cartes à cœur, tu as un très beau fit : il faut le dire."
-      },
-      {
         "texte": "P",
         "pourquoi": "Avec un fit et 11HLD, tu dois soutenir ton partenaire."
       }
@@ -1165,20 +1113,16 @@
     "reponse": "1P",
     "mauvaisesReponses": [
       {
+        "texte": "2P",
+        "pourquoi": "Inutile de sauter pour montrer ta force : 1P est déjà forcing."
+      },
+      {
         "texte": "3SA",
         "pourquoi": "Cette enchère montre 12-14H, et ton partenaire pourrait passer. Tu es plus fort."
       },
       {
         "texte": "4P",
         "pourquoi": "Rien ne dit que ton partenaire a du pique. Prends le temps de chercher."
-      },
-      {
-        "texte": "2C",
-        "pourquoi": "Il faudrait 3 cartes à cœur, et cette enchère montre un jeu faible."
-      },
-      {
-        "texte": "2SA",
-        "pourquoi": "Cette enchère montre 11H avec un jeu régulier."
       }
     ],
     "explication": "Pas de fit à cœur, mais 5 beaux piques à annoncer au palier de 1. Pas besoin de sauter pour montrer ta force : 1P est forcing, ton partenaire ne peut pas passer. Tu montreras ton jeu au tour suivant.",
@@ -1213,10 +1157,6 @@
       {
         "texte": "1SA",
         "pourquoi": "Tu as une majeure 4e : elle passe avant les SA."
-      },
-      {
-        "texte": "1C",
-        "pourquoi": "Il faudrait 4 cartes à cœur."
       },
       {
         "texte": "2K",
@@ -1265,12 +1205,8 @@
         "pourquoi": "Cette enchère montre 11H. Tu es un peu trop fort."
       },
       {
-        "texte": "1C",
-        "pourquoi": "Il faudrait 4 cartes à cœur."
-      },
-      {
-        "texte": "1P",
-        "pourquoi": "Il faudrait 4 cartes à pique."
+        "texte": "2T",
+        "pourquoi": "Ton jeu est régulier et sans majeure 4e : les SA le décrivent mieux que tes 4 trèfles."
       }
     ],
     "explication": "Tu n’as pas de majeure 4e et ton jeu est régulier : tu parles à SA. Avec 12-14H, c’est 3SA, puisque ton partenaire a ouvert.",
@@ -1311,10 +1247,6 @@
         "pourquoi": "Tes majeures passent avant les SA, et ton jeu n’est pas régulier."
       },
       {
-        "texte": "2K",
-        "pourquoi": "Tu n’as qu’une carte à carreau."
-      },
-      {
         "texte": "P",
         "pourquoi": "Avec 7H et deux majeures 5e, tu dois répondre."
       }
@@ -1353,16 +1285,12 @@
         "pourquoi": "Tu as bien 6 trèfles, mais changer de couleur au palier de 2 demande au moins 11H."
       },
       {
-        "texte": "1P",
-        "pourquoi": "Il faudrait 4 cartes à pique."
-      },
-      {
-        "texte": "2K",
-        "pourquoi": "Tu n’as que 2 cartes à carreau."
-      },
-      {
         "texte": "P",
         "pourquoi": "À partir de 6 points, tu dois répondre."
+      },
+      {
+        "texte": "3T",
+        "pourquoi": "Sauter ne remplace pas les points : il t’en manque déjà pour dire 2T."
       }
     ],
     "explication": "Pas de majeure 4e, et pas assez de points pour annoncer tes trèfles au palier de 2. Il reste 1SA, avec 6-10H, même si ton jeu n’est pas fait pour les SA. On l’appelle le 1SA « poubelle ».",
@@ -1403,12 +1331,8 @@
         "pourquoi": "Tu as les points, mais il faut d’abord chercher un fit en majeure."
       },
       {
-        "texte": "1SA",
-        "pourquoi": "Tes majeures passent avant les SA, et tu es trop fort pour cette enchère."
-      },
-      {
-        "texte": "2K",
-        "pourquoi": "La recherche du fit en majeure passe avant le soutien en mineure."
+        "texte": "2SA",
+        "pourquoi": "Tu as 13H, et il faut d’abord chercher un fit en majeure."
       }
     ],
     "explication": "Avec les deux majeures 4e, on annonce la plus économique : 1C. Si ton partenaire a 4 piques, il pourra dire 1P et vous trouverez quand même votre fit.",
@@ -1449,12 +1373,8 @@
         "pourquoi": "Tu as bien 11H, mais cette enchère demande un jeu régulier. Tu as un singleton."
       },
       {
-        "texte": "1P",
-        "pourquoi": "Il faudrait 4 cartes à pique."
-      },
-      {
-        "texte": "3SA",
-        "pourquoi": "Cette enchère montre 12-14H et un jeu régulier."
+        "texte": "3T",
+        "pourquoi": "Inutile de sauter : 2T est déjà forcing."
       }
     ],
     "explication": "Pas de majeure 4e, mais une belle longueur à trèfle et les 11H qu’il faut pour changer de couleur au palier de 2. Cette enchère est forcing : ton partenaire devra reparler.",
@@ -1497,14 +1417,6 @@
       {
         "texte": "1SA",
         "pourquoi": "Tu as 4 cartes à cœur : le fit en majeure passe avant les SA."
-      },
-      {
-        "texte": "2T",
-        "pourquoi": "Tu n’as que 4 trèfles, et tu cacherais ton fit à cœur."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
       }
     ],
     "explication": "Ton partenaire a au moins 4 cœurs et toi aussi : vous êtes fittés. Tu as 12H et 1 point pour le doubleton, soit 13HLD. Avec 12-16HLD, tu soutiens simplement à 2C.",
@@ -1549,10 +1461,6 @@
       {
         "texte": "2SA",
         "pourquoi": "Le fit à pique est trouvé, et tu n’as pas de quoi aller plus loin."
-      },
-      {
-        "texte": "3K",
-        "pourquoi": "Le fit à pique est trouvé, inutile de chercher une autre couleur."
       }
     ],
     "explication": "Le soutien à 2P montre 6-10HLD. Tu es dans la zone minimum (12-16HLD) : la manche est trop loin. L’atout est trouvé, tu peux passer.",
@@ -1591,20 +1499,12 @@
         "pourquoi": "Ton partenaire ne promet que 4 cœurs. Il t’en faudrait 4 aussi pour soutenir."
       },
       {
-        "texte": "1P",
-        "pourquoi": "Il faudrait 4 cartes à pique."
-      },
-      {
         "texte": "2SA",
         "pourquoi": "Cette enchère montre 18-19HL."
       },
       {
         "texte": "2T",
         "pourquoi": "Tu n’as que 4 trèfles. Ton jeu régulier se décrit mieux à SA."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
       }
     ],
     "explication": "Pas de fit à cœur (3 cartes) et pas 4 piques à annoncer au palier de 1. Ton jeu est régulier avec 12-14H : la bonne redemande est 1SA.",
@@ -1649,14 +1549,6 @@
       {
         "texte": "2T",
         "pourquoi": "Tu cacherais ton fit à pique."
-      },
-      {
-        "texte": "1SA",
-        "pourquoi": "Ton jeu n’est pas régulier, et tu as un fit à pique."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "La réponse de 1P est forcing : tu dois reparler."
       }
     ],
     "explication": "Vous avez au moins 8 piques à vous deux. Compte tes points HLD : 15H, 1 point pour le 5e trèfle et 2 points pour le singleton, soit 18HLD. Avec 17-19HLD, tu soutiens à saut : 3P.",
@@ -1695,20 +1587,12 @@
         "pourquoi": "Tu as bien 18H et un jeu régulier, mais il faut d’abord montrer tes 4 piques."
       },
       {
-        "texte": "2C",
-        "pourquoi": "Tu n’as que 2 cartes à cœur."
-      },
-      {
         "texte": "1SA",
         "pourquoi": "Cette enchère montre 12-14H, et elle cacherait tes piques."
       },
       {
         "texte": "3SA",
         "pourquoi": "Ton partenaire n’a peut-être que 6 points, et tu cacherais tes piques."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
       }
     ],
     "explication": "Pas de fit à cœur, mais tu as 4 piques à annoncer au palier de 1. Ton partenaire a peut-être aussi 4 piques : il faut chercher ce fit avant de parler à SA.",
@@ -1742,10 +1626,6 @@
     "question": "Quelle est ta redemande ?",
     "reponse": "3SA",
     "mauvaisesReponses": [
-      {
-        "texte": "P",
-        "pourquoi": "Même avec 6H en face, vous avez de quoi jouer la manche."
-      },
       {
         "texte": "2SA",
         "pourquoi": "Inutile de proposer : ton partenaire passerait avec 6H, alors que la manche est déjà là."
@@ -1795,12 +1675,12 @@
         "pourquoi": "Tu passerais avec 15H. Ici, tu es maximum."
       },
       {
-        "texte": "4SA",
-        "pourquoi": "Vous avez au plus 26HL : bien trop peu pour un chelem."
-      },
-      {
         "texte": "3C",
         "pourquoi": "Ton partenaire a proposé de jouer à SA. Réponds à sa question : minimum ou maximum ?"
+      },
+      {
+        "texte": "4SA",
+        "pourquoi": "Vous avez au plus 26HL : bien trop peu pour un chelem."
       }
     ],
     "explication": "Avec 2SA, ton partenaire te demande si tu es minimum ou maximum. Tu as 17H, le maximum de ton ouverture de 1SA : accepte la manche.",
@@ -1843,16 +1723,8 @@
         "pourquoi": "Ton partenaire n’a peut-être que 6 points. Décris ton jeu, il décidera."
       },
       {
-        "texte": "2K",
-        "pourquoi": "Tu montrerais un jeu minimum."
-      },
-      {
         "texte": "2C",
         "pourquoi": "Tu n’as que 3 cartes à cœur, et ton jeu est trop fort pour cette enchère."
-      },
-      {
-        "texte": "1P",
-        "pourquoi": "Il faudrait 4 cartes à pique."
       }
     ],
     "explication": "Pas de fit à cœur et pas 4 piques à annoncer. Ton jeu est régulier et tu as 17H et 1 point de longueur, soit 18HL. Avec 18-19HL, la bonne redemande est 2SA.",
@@ -1895,10 +1767,6 @@
         "pourquoi": "La manche est là : mieux vaut 9 levées à SA que de s’arrêter à carreau."
       },
       {
-        "texte": "4SA",
-        "pourquoi": "Vous avez environ 25HL : bien trop peu pour un chelem."
-      },
-      {
         "texte": "5K",
         "pourquoi": "La manche à SA demande 9 levées, celle à carreau 11."
       }
@@ -1939,16 +1807,12 @@
         "pourquoi": "Tu cacherais tes 4 piques. Ton partenaire en a peut-être 4 aussi."
       },
       {
-        "texte": "2C",
-        "pourquoi": "Tu n’as que 2 cartes à cœur."
-      },
-      {
         "texte": "2T",
         "pourquoi": "Tu n’as que 4 trèfles, et tu cacherais tes piques."
       },
       {
-        "texte": "P",
-        "pourquoi": "La réponse de 1C est forcing : tu dois reparler."
+        "texte": "2P",
+        "pourquoi": "Inutile de sauter : 1P suffit pour montrer 4 cartes à pique."
       }
     ],
     "explication": "Pas de fit à cœur, mais 4 cartes à pique que tu peux annoncer au palier de 1. On cherche toujours un fit en majeure avant de parler à SA.",
@@ -1983,24 +1847,16 @@
     "reponse": "4P",
     "mauvaisesReponses": [
       {
-        "texte": "2P",
-        "pourquoi": "Cette enchère montre 12-16HLD. Tu es beaucoup trop fort."
-      },
-      {
         "texte": "3P",
         "pourquoi": "Cette enchère montre 17-19HLD, et ton partenaire pourrait passer."
       },
       {
-        "texte": "2SA",
-        "pourquoi": "Tu as un fit à pique et un singleton : joue à pique."
+        "texte": "2P",
+        "pourquoi": "Cette enchère montre 12-16HLD. Tu es beaucoup trop fort."
       },
       {
-        "texte": "2K",
-        "pourquoi": "Tu cacherais ton fit et ta force."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "La réponse de 1P est forcing : tu dois reparler."
+        "texte": "3SA",
+        "pourquoi": "Avec un fit à pique et un singleton, mieux vaut jouer à pique."
       }
     ],
     "explication": "Vous avez au moins 8 piques à vous deux. Compte tes points HLD : 18H, 1 point pour le 5e carreau et 2 points pour le singleton, soit 21HLD. Avec 20-23HLD, tu vas droit à la manche, même si ton partenaire est faible.",
@@ -2039,16 +1895,12 @@
         "pourquoi": "Avec un fit de 8 cartes, la manche à cœur est plus sûre que 3SA."
       },
       {
-        "texte": "4P",
-        "pourquoi": "Ton partenaire n’a pas 4 piques, sinon il les aurait annoncés."
+        "texte": "4SA",
+        "pourquoi": "Vous avez environ 27HL à vous deux : trop peu pour chercher un chelem."
       },
       {
         "texte": "5C",
         "pourquoi": "La manche à cœur est à 4C. Inutile de monter plus haut."
-      },
-      {
-        "texte": "6C",
-        "pourquoi": "Vous n’avez pas assez de points pour un chelem."
       }
     ],
     "explication": "Avec 3SA, ton partenaire a montré 12-14H et un jeu régulier : il a donc au moins 2 cœurs. Avec tes 6 cartes, vous avez un fit de 8 cartes. Avec un fit en majeure, mieux vaut jouer à cœur qu’à SA.",
@@ -2135,16 +1987,8 @@
         "pourquoi": "Cette enchère montre 11-12HLD. Tu es trop fort."
       },
       {
-        "texte": "2C",
-        "pourquoi": "Tu n’as que 4 cartes à cœur, et le fit est à pique."
-      },
-      {
         "texte": "3SA",
         "pourquoi": "Avec un fit à pique et une chicane, joue à l’atout."
-      },
-      {
-        "texte": "P",
-        "pourquoi": "Avec 15HLD et un fit, la manche est là."
       }
     ],
     "explication": "Ton partenaire annonce 4 piques et tu en as 4 aussi : voilà le fit. Tu as 11H, 1 point pour le 5e trèfle et 3 points pour la chicane, soit 15HLD. Avec 13-15HLD, tu vas à la manche.",
@@ -2189,12 +2033,8 @@
         "pourquoi": "Avec les 18-19HL de ton partenaire, la manche est là."
       },
       {
-        "texte": "3P",
-        "pourquoi": "Tu n’as que 3 cartes à pique, et le fit à cœur est déjà trouvé."
-      },
-      {
-        "texte": "6C",
-        "pourquoi": "Vous n’avez pas assez de points pour un chelem."
+        "texte": "3C",
+        "pourquoi": "Tu as déjà tout pour conclure : le fit et les points. Dis la manche tout de suite."
       }
     ],
     "explication": "Avec 2SA, ton partenaire a montré un jeu régulier de 18-19HL : il a donc au moins 2 cœurs. Avec tes 6 cartes, vous avez un fit de 8 cartes et largement les points de la manche. Choisis 4C.",
@@ -2287,10 +2127,6 @@
       {
         "texte": "3P",
         "pourquoi": "Le fit à cœur est trouvé, inutile de chercher ailleurs."
-      },
-      {
-        "texte": "6C",
-        "pourquoi": "Vous n’avez pas assez de points pour un chelem."
       }
     ],
     "explication": "Avec 3C, ton partenaire montre 17-19HLD et te demande si tu es minimum ou maximum. Tu as 9H et 1 point pour le doubleton, soit 10HLD : vous avez entre 27 et 29HLD. La manche est là.",
@@ -2337,10 +2173,6 @@
       {
         "texte": "2P",
         "pourquoi": "Le fit à cœur est trouvé, inutile de chercher ailleurs."
-      },
-      {
-        "texte": "2SA",
-        "pourquoi": "Avec un fit à cœur et une chicane, joue à l’atout."
       }
     ],
     "explication": "Ton partenaire a montré 4 cœurs et 12-16HLD. Tu as 8H, 1 point pour le 5e trèfle et 3 points pour la chicane, soit 12HLD. Avec 11-12HLD, tu proposes la manche en disant 3C : il continuera s’il est maximum.",

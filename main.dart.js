@@ -57017,7 +57017,7 @@ q=A.M(a).ok.Q
 if(q==null)q=g
 else{j=A.M(a).ax
 h=j.rx
-q=q.ba(h==null?j.k3:h)}q=A.b7(A.b([new A.a6j(e,g),new A.a5g(d,e,g),B.Wq,B.IU,B.Gy,new A.a1j(c,g),A.aE("Version 1.3.0\nBridgitte \xa9 2026 anthow. Tous droits r\xe9serv\xe9s. Les fiches appartiennent \xe0 leurs auteurs.",g,g,g,g,g,q,g,g,g)],t.p),B.G,B.n,B.o,12,B.p)
+q=q.ba(h==null?j.k3:h)}q=A.b7(A.b([new A.a6j(e,g),new A.a5g(d,e,g),B.Wq,B.IU,B.Gy,new A.a1j(c,g),A.aE("Version 1.4.0\nBridgitte \xa9 2026 anthow. Tous droits r\xe9serv\xe9s. Les fiches appartiennent \xe0 leurs auteurs.",g,g,g,g,g,q,g,g,g)],t.p),B.G,B.n,B.o,12,B.p)
 break A}q=B.cI
 break A}return A.rD(f,A.kc(!0,A.nl(new A.i2(B.LW,q,g),g,g,B.at),B.a5,!0))}}
 A.a6j.prototype={
