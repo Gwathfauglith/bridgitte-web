@@ -2199,6 +2199,47 @@
     }
   },
   {
+    "id": "fiche-jbeq62z8",
+    "themes": [
+      "deuxieme-enchere-repondant"
+    ],
+    "titre": "Quelle est ta 2ème enchère ?",
+    "question": "Ton partenaire a ouvert de 1K. Sur ta réponse par 1C, il fait la redemande de 1P.\nA toi !",
+    "reponse": "3C",
+    "mauvaisesReponses": [
+      {
+        "texte": "2C",
+        "pourquoi": "indique bien 6 cartes à Coeur mais un jeu plus faible."
+      },
+      {
+        "texte": "4C",
+        "pourquoi": "L'ouvreur n'a pas promis un nombre minimum de coeurs : il peut être singleton voire chicane dans la couleur. Prudence !"
+      }
+    ],
+    "explication": "6 belles cartes à Coeur, dans une main de 12 HL comportant des cartes intéressantes dans les couleurs de l'ouvreur : le Roi de Pique et la Dame de Carreau La répétition de la couleur à saut n'est pas Forcing, elle indique 11-12 HL (9-10 H).",
+    "difficulte": 2,
+    "jeu": {
+      "donneur": "S",
+      "vulnerabilite": "personne",
+      "mains": {
+        "N": {
+          "P": "R10",
+          "C": "AV10764",
+          "K": "D98",
+          "T": "43"
+        }
+      },
+      "encheres": [
+        "1K",
+        "passe",
+        "1C",
+        "passe",
+        "1P",
+        "passe"
+      ]
+    }
+  },
+  {
     "id": "ouv-002",
     "themes": [
       "ouvertures",
